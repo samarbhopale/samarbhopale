@@ -23,7 +23,8 @@
 - 🌱 Building practical projects across **Web Development**, **Data Analysis**, and **Algorithms**
 - 💻 Core languages: **JavaScript**, **Python**, **PHP**, and **HTML/CSS**
 - 🔍 Focused on turning ideas into clean, interactive applications
-- 📫 Reach me on GitHub: [@samarbhopale](https://github.com/samarbhopale) (https://www.linkedin.com/in/samar-bhopale-415675306/)(samarbhopale@gmail.com)
+- 📫 Reach me on GitHub: [@samarbhopale](https://github.com/samarbhopale)
+- linkedin(https://www.linkedin.com/in/samar-bhopale-415675306/)(samarbhopale@gmail.com)
 
 ---
 
